@@ -1,0 +1,12 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+app/build/
+.DS_Store
+captures/
+*.apk
+*.p12
+push_to_github.sh
+.github_token

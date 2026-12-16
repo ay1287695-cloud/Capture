@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Game Traffic Capture</string>
+    <string name="entry_detail_title">Captured Entry</string>
+
+    <string name="btn_start">Start Capture</string>
+    <string name="btn_stop">Stop Capture</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_export">Export JSON</string>
+    <string name="btn_install_ca">Install Root CA</string>
+
+    <string name="status_idle">Idle — capture is stopped</string>
+    <string name="status_running">Capturing… %1$d entries</string>
+    <string name="status_paused">Paused — %1$d entries buffered</string>
+
+    <string name="hint_search">Search host, path, method…</string>
+
+    <string name="notification_channel_name">Traffic Capture</string>
+    <string name="notification_title">Game Traffic Capture running</string>
+    <string name="notification_text">Tap to open. Stop from the app to end capture.</string>
+
+    <string name="ca_install_explanation">To decrypt HTTPS traffic this app must install a local root
+        certificate that you generate on THIS device and that never leaves it. Android will ask you to
+        confirm installing it as a trusted certificate. If the target app uses certificate pinning,
+        its HTTPS traffic cannot be decrypted this way — it will still be relayed so the app keeps
+        working, just logged as raw encrypted bytes instead of parsed HTTP.</string>
+</resources>
